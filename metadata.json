@@ -1,0 +1,5 @@
+{
+  "name": "Gerenciador de Clipping T",
+  "description": "Uma aplicação para registrar, organizar e analisar clippings de notícias para clientes, utilizando a API Gemini para descobrir novas menções na mídia.",
+  "requestFramePermissions": []
+}
